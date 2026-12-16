@@ -1,0 +1,9 @@
+{
+  "name": "vikram-fresher-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve -l 5173 .",
+    "build": "node -e \"console.log('Static portfolio ready')\"",
+    "preview": "npx serve -l 4173 ."
+  }
+}

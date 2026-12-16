@@ -1,0 +1,9 @@
+{
+  "name": "vikram-gaikwad-portfolio-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix vikram-fresher-portfolio run dev",
+    "build": "npm --prefix vikram-fresher-portfolio run build",
+    "preview": "npm --prefix vikram-fresher-portfolio run preview"
+  }
+}
